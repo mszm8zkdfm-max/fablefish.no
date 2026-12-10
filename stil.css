@@ -58,6 +58,7 @@ section > h3:first-of-type { margin-top: 0; }
          padding: 11px 20px; border-radius: 14px; }
 .knapp:hover { background: #000; }
 .knapp.snart { background: rgba(41,46,71,.1); color: var(--ink); }
+.plattformer { color: var(--muted); font-size: 15px; }
 .skjermbilder { display: flex; gap: 18px; overflow-x: auto; padding: 4px 2px 12px; }
 .skjermbilder img { width: 240px; flex: none; border-radius: 28px; box-shadow: 0 8px 24px rgba(41,46,71,.18); }
 
